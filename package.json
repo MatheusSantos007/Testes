@@ -1,0 +1,11 @@
+{
+  "name": "automacao-calculadora-descontos",
+  "version": "1.0.0",
+  "description": "Automação dos 11 casos de teste da oficina de Playwright",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
